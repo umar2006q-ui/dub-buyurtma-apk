@@ -43,5 +43,14 @@
   "v": "story/ramka.mp4",
   "go": "frames",
   "apk": 166
+ },
+ {
+  "id": "n50",
+  "at": 1798141564099,
+  "t": "Chat qulayroq",
+  "x": "Ovozni tezroq eshiting, xabarni chapga surib javob bering, o'chirilganni qaytaring",
+  "v": "story/chat50.mp4",
+  "go": "",
+  "apk": 167
  }
 ]
