@@ -1,0 +1,47 @@
+[
+ {
+  "id": "start_elon",
+  "t": "E'lon berish",
+  "x": "Nomi, narxi va muddatini yozasiz, qolgani bizdan",
+  "v": "story/elon.mp4",
+  "go": "new",
+  "who": "homiy",
+  "start": 1
+ },
+ {
+  "id": "start_tolov",
+  "t": "To'lov qanday o'tadi",
+  "x": "Summani aynan shunday o'tkazing, o'zi tasdiqlanadi",
+  "v": "story/tolov.mp4",
+  "go": "orders",
+  "who": "homiy",
+  "start": 1
+ },
+ {
+  "id": "start_ariza",
+  "t": "Ariza yuborish",
+  "x": "Yoqqan e'londa «Olish» ni bosing",
+  "v": "story/ariza.mp4",
+  "go": "home",
+  "who": "perf",
+  "start": 1
+ },
+ {
+  "id": "n47",
+  "at": 1798099231019,
+  "t": "Ilova faslga kiradi",
+  "x": "Belgi har faslda o'zi almashadi, yangiliklar shu yerda video bo'lib chiqadi",
+  "v": "story/fasl.mp4",
+  "go": "look",
+  "apk": 166
+ },
+ {
+  "id": "n49",
+  "at": 1798099231020,
+  "t": "Yangi ramkalar",
+  "x": "28 tasi qayta chizildi. Har faslning o'z bepul ramkasi bor",
+  "v": "story/ramka.mp4",
+  "go": "frames",
+  "apk": 166
+ }
+]
