@@ -52,5 +52,14 @@
   "v": "story/chat50.mp4",
   "go": "",
   "apk": 167
+ },
+ {
+  "id": "n51",
+  "at": 1798144384289,
+  "t": "Arxiv va qulay narx",
+  "x": "Eski chatni arxivga oling, narxni 500 000 ko'rinishida yozing",
+  "v": "story/arxiv51.mp4",
+  "go": "search",
+  "apk": 168
  }
 ]
